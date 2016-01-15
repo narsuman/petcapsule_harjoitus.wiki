@@ -6,13 +6,13 @@ tv:NarsuMan
 
 
 
-## XXXXXX-palvelun/ohjelmiston vaatimusmäärittely
+## PetCapsule V 1.0  vaatimusmäärittely
 
-Dokumentin versionumero X.Y
+Dokumentin versionumero 0.1
 
 ### Materiaalin luokittelu
 
-Salattu/Julkinen
+Julkinen
 
 ### Oikeudet
 

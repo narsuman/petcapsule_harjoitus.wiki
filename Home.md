@@ -63,7 +63,7 @@ Sisällysluettelo ?
 
 ### Sidosryhmät (Stakeholders)
 
-![](https://www.lucidchart.com/publicSegments/view/c7f60712-521e-4263-be59-c578b118457b/image.png)
+![](https://www.lucidchart.com/publicSegments/view/2efaf7e6-808d-43d3-9b3f-2be7ac07a9f2/image.png)
 
 https://en.wikipedia.org/wiki/Stakeholder_analysis
 

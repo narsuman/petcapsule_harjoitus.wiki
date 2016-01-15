@@ -1,4 +1,4 @@
 Welcome to the petcapsule_harjoitus wiki!
 
 
-![](https://www.lucidchart.com/documents/view/49133b1e-818e-491b-a466-014ea965606d)
+![](https://www.lucidchart.com/publicSegments/view/018aee41-02ec-4bfa-8956-e725e809987a/image.png)
